@@ -8,9 +8,9 @@
 <body>
 
     <header>
-        <img src = "img.png" width="100" height="100"><h1>Job Finder</h1>
+        <h1>Job Finder</h1>
   <p>Your gateway to careers</p>
-
+<hr>
   <nav>
     <a href="index.html">Home</a> |
     <a href="jobs.html">Jobs</a> |
@@ -18,7 +18,85 @@
     <a href="post-job.html">Post a Job</a> |
     <a href="login.html">Login</a>
   </nav>
+  <hr>
 </header>
+
+<main>
+    <section>
+        <h2>Search Jobs</h2>
+    <form>
+        <div>
+            <label for="Job title">Job title: </label>
+            <input type="text" placeholder="Enter Title">
+        </div>
+        <br>
+        <div>
+            <label for="Location">Location: </label>
+           <input type="text" placeholder="Enter Title">
+        </div>
+<br>
+        <div>
+            <label for="experience">Experience:</label>
+        <select id="experience" name="experience">
+            <option value="">Select</option>
+            <option value="fresher">Fresher</option>
+            <option value="1-3">1–3 Years</option>
+            <option value="3-5">3–5 Years</option>
+            <option value="5+">5+ Years</option>
+        </select>
+        </div>
+<br>
+
+        <div>
+            <label for="jobtype">Job Type:</label>
+            <select id="jobtype">
+             <option>Full Time</option>
+             <option>Part Time</option>
+             <option>Internship</option>
+             <option>Remote</option>
+            </select>
+        </div>
+        <br>
+        <button>Search</button>
+
+    </form>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>Available Jobs</h2>
+        <article>
+            <h3>Frontend Developer</h3>
+            <p><b>Companies</b> Amazon</p>
+            <p><b>Location:</b> Ambala</p>
+            <p><b>Experience:</b> 1-3 Years</p>
+            <p><b>Skills:</b> HTML, CSS, JAVASCRIPT</p>
+            <button>Apply</button>
+
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Software Developer</h3>
+            <p><b>Companies</b> Google</p>
+            <p><b>Location:</b> Benuluru</p>
+            <p><b>Experience:</b> 3-5 Years</p>
+            <p><b>Skills:</b> JAVA, DSA, GIT</p>
+            <button>Apply</button>
+
+        </article>
+
+    </section>
+    
+</main>
+
+<hr>
+
+<footer>
+    &copy;copyright Reserved by Amandeep Singh
+</footer>
 
     
 </body>
