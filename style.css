@@ -6,25 +6,24 @@
 }
 
 body {
-    background-color: #f4f6f8;
+    background: linear-gradient(to right, #eef2f3, #dbe9f4);
     color: #333;
     line-height: 1.6;
 }
 
 header {
-    background-color: #1e3a8a;
+    background-color: #0f172a;
     color: white;
+    padding: 20px;
     text-align: center;
-    padding: 20px 10px;
 }
 
 header h1 {
-    font-size: 36px;
+    font-size: 32px;
 }
 
 header p {
-    font-size: 16px;
-    margin-bottom: 10px;
+    margin: 5px 0 10px;
 }
 
 nav {
@@ -32,81 +31,83 @@ nav {
 }
 
 nav a {
-    color: #facc15;
+    color: #38bdf8;
     text-decoration: none;
-    margin: 0 10px;
+    margin: 0 15px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    text-decoration: underline;
+    color: #facc15;
 }
 
 main {
-    max-width: 900px;
+    width: 90%;
+    max-width: 1000px;
     margin: 30px auto;
-    padding: 20px;
-    background-color: white;
-    border-radius: 6px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
 
-section h2 {
+h2 {
     margin-bottom: 15px;
-    color: #1e3a8a;
+    color: #0f172a;
 }
 
-form div {
-    margin-bottom: 10px;
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-label {
-    display: inline-block;
-    width: 120px;
-    font-weight: bold;
+.form-group {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
 }
 
-input[type="text"],
-select {
-    padding: 6px;
-    width: 220px;
+input, select {
+    padding: 8px;
     border: 1px solid #ccc;
-    border-radius: 4px;
-}
-
-button {
-    background-color: #1e3a8a;
-    color: white;
-    padding: 8px 16px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #2563eb;
-}
-
-article {
-    padding: 15px;
-    margin-bottom: 20px;
-    background-color: #f9fafb;
-    border: 1px solid #ddd;
     border-radius: 5px;
 }
 
-article h3 {
-    color: #111827;
-    margin-bottom: 8px;
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-article p {
-    margin: 5px 0;
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.job-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
 }
 
 footer {
     text-align: center;
     padding: 15px;
-    background-color: #1e3a8a;
+    background-color: #0f172a;
     color: white;
     margin-top: 30px;
 }
