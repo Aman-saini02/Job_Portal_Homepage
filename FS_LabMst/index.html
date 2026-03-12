@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Expense Tracker</h2>
+
+Expense Name:
+<input type="text" id="name"><br><br>
+
+Amount:
+<input type="number" id="amount"><br><br>
+
+Category:
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+</select>
+
+<br><br>
+
+<button onclick="addExpense()">Add Expense</button>
+<button onclick="updateExpense()">Update Expense</button>
+
+<br><br>
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Amount</th>
+<th>Category</th>
+<th>Action</th>
+</tr>
+
+<tbody id="table"></tbody>
+</table>
+
+<h3>Total Expense: <span id="total">0</span></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
